@@ -1,0 +1,11 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.fanica.fun",
+      "sha256_cert_fingerprints":
+        ["FC:A2:16:72:FB:79:E4:4B:7C:6B:0E:C4:1D:27:DA:87:BA:23:5D:37:0A:DB:E3:1A:E2:7B:C1:A9:1A:C1:93:0D"]
+    }
+  }
+]
